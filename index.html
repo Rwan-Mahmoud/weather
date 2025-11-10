@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/all.min.css" />
+  <link rel="stylesheet" href="./css/bootstrap.min.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container py-4">
+      <div class="d-flex gap-3 align-items-center">
+        <img src="./images/logo.png" alt="Weather Logo" width="50" />
+        <div>
+          <h1 class="mb-0 text-white">Weather</h1>
+          <a class="text-decoration-none text-white small" href="#">tagline goes here</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="first min-vh-100 py-5">
+    <div class="container">
+      <!-- Search -->
+      <div class="w-100 mt-5 d-flex justify-content-center">
+        <form class="w-100 position-relative" id="searchForm">
+          <input
+            id="cityInput"
+            class="w-100 rounded-pill p-3 text-white border-0"
+            type="search"
+            placeholder="Find your location..."
+            value="Cairo"
+          />
+          <button
+            class="searchbtn position-absolute rounded-pill text-white bg-primary border-0"
+            type="submit"
+          >
+            Find
+          </button>
+        </form>
+      </div>
+
+      <!-- Weather Cards -->
+      <div class="row mt-5" id="weatherRow">
+        <!-- Cards will be injected here by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Scripts -->
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/weather.js"></script>
+</body>
+</html>
